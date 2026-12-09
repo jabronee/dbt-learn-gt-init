@@ -36,6 +36,6 @@ models:
   jaffle_shop:
     +materialized: view
     marts:
-    +static_analysis: strict
+    +static_analysis: strict 
 
     
