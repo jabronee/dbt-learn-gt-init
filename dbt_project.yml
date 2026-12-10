@@ -34,8 +34,10 @@ clean-targets:         # directories to be removed by `dbt clean`
 
 models:
   jaffle_shop:
-    +materialized: view
+    staging: 
+      +materialized: view
     marts:
-    +static_analysis: strict 
+      +materialized: table
+      +static_analysis: strict 
 
     
